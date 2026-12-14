@@ -1,0 +1,21 @@
+# Private credentials
+.streamlitsecrets.toml
+.env
+.env.
+
+# Python environment
+venv
+.venv
+__pycache__
+.pyc
+
+# Local history
+project_history.json
+
+# Generated files
+.zip
+generated_project
+generated_projects
+
+# Old backups
+.streamlit_old
